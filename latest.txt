@@ -1,7 +1,7 @@
-version=1.6.5
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net48.dll|a6cfdd2514cf85bcf255a5b99c604177d87a74402afd32b263bafa27f044f920
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net48.dll|a6cfdd2514cf85bcf255a5b99c604177d87a74402afd32b263bafa27f044f920
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net8.dll|18096a2cbaff7a799ee24e118e0e5dad40616e6464c6e05e8dcaec00d9a3a98f
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net8.dll|18096a2cbaff7a799ee24e118e0e5dad40616e6464c6e05e8dcaec00d9a3a98f
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net8.dll|18096a2cbaff7a799ee24e118e0e5dad40616e6464c6e05e8dcaec00d9a3a98f
-note=Link rules: a discipline can have several rules, so ARC can keep both the ARC RT and the FC RT link. Each rule picks the link discipline and the code.
+version=1.6.6
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net48.dll|5612f3c783714f141c1cf34aa724f0f4fee6109886e92e78c236ab440ce01baa
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net48.dll|5612f3c783714f141c1cf34aa724f0f4fee6109886e92e78c236ab440ce01baa
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net8.dll|6d710ee6ac50f3cac563b067292c7153c3d87da7e3a34bfb9087087fc19248c0
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net8.dll|6d710ee6ac50f3cac563b067292c7153c3d87da7e3a34bfb9087087fc19248c0
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net8.dll|6d710ee6ac50f3cac563b067292c7153c3d87da7e3a34bfb9087087fc19248c0
+note=Pick links per model on the main page: choose "Pick links..." in Links for selected (or double-click a model), tick the link types to keep (ARC + RT, FC + RT, ARC + OA ...) or add your own. Works for several models at once.
