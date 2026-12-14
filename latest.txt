@@ -1,8 +1,10 @@
-version=1.5.2
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net48.dll|a4f169f0008a239c85565fec406cfbfc8091a11181dd9df92fb05490bccf0dcc
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net48.dll|a4f169f0008a239c85565fec406cfbfc8091a11181dd9df92fb05490bccf0dcc
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net8.dll|547468a080501dcbc7d7c87df45be3cabaadea8cbd1e6ac8dd4f908cd0adc01e
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net8.dll|547468a080501dcbc7d7c87df45be3cabaadea8cbd1e6ac8dd4f908cd0adc01e
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net8.dll|547468a080501dcbc7d7c87df45be3cabaadea8cbd1e6ac8dd4f908cd0adc01e
-note=Removed the Update log button (updates are still checked and logged in the background).
-note=All windows float over Revit and do not lock it: the main window, Settings and the report stay open while you work.
+version=1.6.0
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net48.dll|eacf913cf69956b1b1d7c4297ba6826e8219e10aa2885e8e148994987b3d4504
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net48.dll|eacf913cf69956b1b1d7c4297ba6826e8219e10aa2885e8e148994987b3d4504
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net8.dll|a783566805193a2ee9ee60f7a77e8850d4ef7a20ce9189c4a554e55acfbc6bef
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net8.dll|a783566805193a2ee9ee60f7a77e8850d4ef7a20ce9189c4a554e55acfbc6bef
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net8.dll|a783566805193a2ee9ee60f7a77e8850d4ef7a20ce9189c4a554e55acfbc6bef
+note=New default Links choice "Auto (by discipline)": ARC, INT and FC models keep only their own RT link (name must contain the discipline and RT); MEP, landscape and every other discipline export without links.
+note=A model that is itself the RT keeps its attached units and pods.
+note=Rules are editable in Settings > Export options (CODE=words).
+note=The report lists the links kept and the links skipped for each model, and warns if no link matched.
