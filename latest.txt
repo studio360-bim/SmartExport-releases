@@ -1,7 +1,8 @@
-version=1.6.2
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net48.dll|2d3c78e4005a0d324ac13116a71bed986e84e042ae7421227903c5df267b0f4a
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net48.dll|2d3c78e4005a0d324ac13116a71bed986e84e042ae7421227903c5df267b0f4a
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net8.dll|18ef1bbbc980278fa731a369462bc4460ac7e17384f0519ee40d2e62a576f683
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net8.dll|18ef1bbbc980278fa731a369462bc4460ac7e17384f0519ee40d2e62a576f683
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net8.dll|18ef1bbbc980278fa731a369462bc4460ac7e17384f0519ee40d2e62a576f683
-note=New progress window: shows the stage of each model (opening, setting up, checking, exporting, closing), a bar that moves within each model, elapsed time, time for this model and an estimate of what is left. It stays live while Revit is busy.
+version=1.6.3
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.3/BatchNwc_net48.dll|26b8148426be02cf75c50942d687fcc2f9ae0fc6c5ce2c82e2fec9441eb1d057
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.3/BatchNwc_net48.dll|26b8148426be02cf75c50942d687fcc2f9ae0fc6c5ce2c82e2fec9441eb1d057
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.3/BatchNwc_net8.dll|50190a466911d11a6ea7126fd171df06b4e14faaf035514e504fdb995dbe595f
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.3/BatchNwc_net8.dll|50190a466911d11a6ea7126fd171df06b4e14faaf035514e504fdb995dbe595f
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.3/BatchNwc_net8.dll|50190a466911d11a6ea7126fd171df06b4e14faaf035514e504fdb995dbe595f
+note=Faster open of models whose worksets stay closed: one reopen with the full workset list first; the slow reset (two extra opens) is only used if that fails.
+note=The report details now show the time spent opening, checking and exporting, and closing each model.
