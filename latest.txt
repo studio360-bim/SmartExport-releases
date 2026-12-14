@@ -1,7 +1,7 @@
-version=1.4.1
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net48.dll|6fc7eb5eea0a1974b42a15e0acbb4daaad51a4bb777c1bb1ccb5b330ec67cd61
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net48.dll|6fc7eb5eea0a1974b42a15e0acbb4daaad51a4bb777c1bb1ccb5b330ec67cd61
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net8.dll|8ce581ca0e2074150f4f325030f7c174cb3c78f045a49947b0a068d91a407746
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net8.dll|8ce581ca0e2074150f4f325030f7c174cb3c78f045a49947b0a068d91a407746
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net8.dll|8ce581ca0e2074150f4f325030f7c174cb3c78f045a49947b0a068d91a407746
-note=Updates now come from the studio360-bim/SmartExport-releases repository.
+version=1.4.2
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net48.dll|e04e4c777b658e2651820c8e14a38ce1e6a5257fde4ba74e0e6c0f1ae286a7f7
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net48.dll|e04e4c777b658e2651820c8e14a38ce1e6a5257fde4ba74e0e6c0f1ae286a7f7
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net8.dll|0392e3e2fb015a7d708dd052c5451531a74521fb0f8ee2cf6aab874bf61a9738
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net8.dll|0392e3e2fb015a7d708dd052c5451531a74521fb0f8ee2cf6aab874bf61a9738
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net8.dll|0392e3e2fb015a7d708dd052c5451531a74521fb0f8ee2cf6aab874bf61a9738
+note=When an export finishes, the export folder opens in Explorer (Settings > Output can turn this off).
