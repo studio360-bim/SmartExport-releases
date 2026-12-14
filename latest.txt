@@ -1,8 +1,7 @@
-version=1.6.4
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.4/BatchNwc_net48.dll|7cf4493817e180deb587070b7f8f18ce04e3f12ec8438bca1414b0efcf2eb76e
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.4/BatchNwc_net48.dll|7cf4493817e180deb587070b7f8f18ce04e3f12ec8438bca1414b0efcf2eb76e
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.4/BatchNwc_net8.dll|718186a467ed98a31cdd8d2ea3e3a8c7008aa0ed1fed78a9388caea5cf85c81b
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.4/BatchNwc_net8.dll|718186a467ed98a31cdd8d2ea3e3a8c7008aa0ed1fed78a9388caea5cf85c81b
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.4/BatchNwc_net8.dll|718186a467ed98a31cdd8d2ea3e3a8c7008aa0ed1fed78a9388caea5cf85c81b
-note=Links by discipline is now a small list with Add rule / Remove. Pick the discipline and the link code from lists (or type your own); no more typing rules.
-note=Fixed the rules showing on one line.
+version=1.6.5
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net48.dll|a6cfdd2514cf85bcf255a5b99c604177d87a74402afd32b263bafa27f044f920
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net48.dll|a6cfdd2514cf85bcf255a5b99c604177d87a74402afd32b263bafa27f044f920
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net8.dll|18096a2cbaff7a799ee24e118e0e5dad40616e6464c6e05e8dcaec00d9a3a98f
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net8.dll|18096a2cbaff7a799ee24e118e0e5dad40616e6464c6e05e8dcaec00d9a3a98f
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.5/BatchNwc_net8.dll|18096a2cbaff7a799ee24e118e0e5dad40616e6464c6e05e8dcaec00d9a3a98f
+note=Link rules: a discipline can have several rules, so ARC can keep both the ARC RT and the FC RT link. Each rule picks the link discipline and the code.
