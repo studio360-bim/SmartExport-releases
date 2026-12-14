@@ -1,7 +1,8 @@
-version=1.6.6
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net48.dll|5612f3c783714f141c1cf34aa724f0f4fee6109886e92e78c236ab440ce01baa
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net48.dll|5612f3c783714f141c1cf34aa724f0f4fee6109886e92e78c236ab440ce01baa
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net8.dll|6d710ee6ac50f3cac563b067292c7153c3d87da7e3a34bfb9087087fc19248c0
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net8.dll|6d710ee6ac50f3cac563b067292c7153c3d87da7e3a34bfb9087087fc19248c0
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.6/BatchNwc_net8.dll|6d710ee6ac50f3cac563b067292c7153c3d87da7e3a34bfb9087087fc19248c0
-note=Pick links per model on the main page: choose "Pick links..." in Links for selected (or double-click a model), tick the link types to keep (ARC + RT, FC + RT, ARC + OA ...) or add your own. Works for several models at once.
+version=1.7.0
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.7.0/BatchNwc_net48.dll|c65f06e033dfc65c1ad685ad96480f579e44d323ebe3ed43714257f81358b461
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.7.0/BatchNwc_net48.dll|c65f06e033dfc65c1ad685ad96480f579e44d323ebe3ed43714257f81358b461
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.7.0/BatchNwc_net8.dll|78faff4461f99bc1b575ea5c7c608d7ed42f16bde5b8dc1fa030174e616af085
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.7.0/BatchNwc_net8.dll|78faff4461f99bc1b575ea5c7c608d7ed42f16bde5b8dc1fa030174e616af085
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.7.0/BatchNwc_net8.dll|78faff4461f99bc1b575ea5c7c608d7ed42f16bde5b8dc1fa030174e616af085
+note=Updates no longer need a Revit restart. A small loader (installed by this setup, which needs one restart) opens the newest installed version each time you click Smart Export. After you accept an update, Smart Export opens with the new version straight away.
+note=Setup now installs the loader; the manifest points to it.
