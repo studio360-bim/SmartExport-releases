@@ -1,0 +1,7 @@
+version=1.4.1
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net48.dll|6fc7eb5eea0a1974b42a15e0acbb4daaad51a4bb777c1bb1ccb5b330ec67cd61
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net48.dll|6fc7eb5eea0a1974b42a15e0acbb4daaad51a4bb777c1bb1ccb5b330ec67cd61
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net8.dll|8ce581ca0e2074150f4f325030f7c174cb3c78f045a49947b0a068d91a407746
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net8.dll|8ce581ca0e2074150f4f325030f7c174cb3c78f045a49947b0a068d91a407746
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.1/BatchNwc_net8.dll|8ce581ca0e2074150f4f325030f7c174cb3c78f045a49947b0a068d91a407746
+note=Updates now come from the studio360-bim/SmartExport-releases repository.
