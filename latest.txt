@@ -1,7 +1,7 @@
-version=1.4.2
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net48.dll|e04e4c777b658e2651820c8e14a38ce1e6a5257fde4ba74e0e6c0f1ae286a7f7
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net48.dll|e04e4c777b658e2651820c8e14a38ce1e6a5257fde4ba74e0e6c0f1ae286a7f7
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net8.dll|0392e3e2fb015a7d708dd052c5451531a74521fb0f8ee2cf6aab874bf61a9738
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net8.dll|0392e3e2fb015a7d708dd052c5451531a74521fb0f8ee2cf6aab874bf61a9738
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.2/BatchNwc_net8.dll|0392e3e2fb015a7d708dd052c5451531a74521fb0f8ee2cf6aab874bf61a9738
-note=When an export finishes, the export folder opens in Explorer (Settings > Output can turn this off).
+version=1.4.3
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net48.dll|bd3412e108826f8d091efbbbc287c25a0ee5670be5ea2bf8202ebe6c0481c70e
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net48.dll|bd3412e108826f8d091efbbbc287c25a0ee5670be5ea2bf8202ebe6c0481c70e
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net8.dll|dba29d8b14052b42bc56b1abae1bf80a655d8f1d5b1d20d54d20010653157902
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net8.dll|dba29d8b14052b42bc56b1abae1bf80a655d8f1d5b1d20d54d20010653157902
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net8.dll|dba29d8b14052b42bc56b1abae1bf80a655d8f1d5b1d20d54d20010653157902
+note=Required categories now list MEP, Architecture and Structure categories, with MEP / Arch / Structure / All / None buttons. New sets still start with the MEP ones ticked.
