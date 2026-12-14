@@ -1,9 +1,7 @@
-version=1.8.0
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.0/BatchNwc_net48.dll|f738fb6a4dd426437589fbf941c11c8908338a2656d5198c41e926a3c322a633
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.0/BatchNwc_net48.dll|f738fb6a4dd426437589fbf941c11c8908338a2656d5198c41e926a3c322a633
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.0/BatchNwc_net8.dll|14c7e884618d448a91d2fda280da0e867a9004268c44cf8d25f4d26aff7afbc3
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.0/BatchNwc_net8.dll|14c7e884618d448a91d2fda280da0e867a9004268c44cf8d25f4d26aff7afbc3
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.0/BatchNwc_net8.dll|14c7e884618d448a91d2fda280da0e867a9004268c44cf8d25f4d26aff7afbc3
-note=Links choices are now No links / Attached only / All links / Pick links. "Auto (by discipline)" and its Settings list are gone; models that used Auto became a pick with the same links.
-note=Removed duplicates: the "Hide Revit links" setting (the Links choice per model decides), and the checks Section box off, Detail level Fine, CAD imports hidden and Required categories visible (the NWC view standard already checks and fixes these).
-note=Removed the unused update-log viewer code.
+version=1.8.1
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.1/BatchNwc_net48.dll|e485ea8435be5ec7e6d01bad6f615e396457584af0ac8b53e32b94756a6d11f9
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.1/BatchNwc_net48.dll|e485ea8435be5ec7e6d01bad6f615e396457584af0ac8b53e32b94756a6d11f9
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.1/BatchNwc_net8.dll|2fe7fe4892c7a6baa0b266583801aa657eb8343d1f8e08707662a1cc2c693392
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.1/BatchNwc_net8.dll|2fe7fe4892c7a6baa0b266583801aa657eb8343d1f8e08707662a1cc2c693392
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.8.1/BatchNwc_net8.dll|2fe7fe4892c7a6baa0b266583801aa657eb8343d1f8e08707662a1cc2c693392
+note=Pick links: new tick box "Skip copies of a link". A link that is placed twice (a copy moved to another level or place) keeps only its first placement; copies are hidden and counted in the report.
