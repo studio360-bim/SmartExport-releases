@@ -1,8 +1,7 @@
-version=1.6.1
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net48.dll|2ab16937ff439c4929d234baca05928530b2ed85c47b368b84181fa92f35d19d
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net48.dll|2ab16937ff439c4929d234baca05928530b2ed85c47b368b84181fa92f35d19d
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net8.dll|359a96fd3a6bba176c694b9c2dae2dc338c45731e03432b04b418e30e3ddb4ec
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net8.dll|359a96fd3a6bba176c694b9c2dae2dc338c45731e03432b04b418e30e3ddb4ec
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net8.dll|359a96fd3a6bba176c694b9c2dae2dc338c45731e03432b04b418e30e3ddb4ec
-note=Export options now lists the Navisworks settings in two simple columns: element IDs, properties, parameters, room attribute, URLs, divide into levels, room geometry, construction parts, lights, linked CAD, missing materials, coordinates and faceting factor.
-note=Defaults match the Navisworks Revit settings you use. "Use recommended" resets them.
+version=1.6.2
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net48.dll|2d3c78e4005a0d324ac13116a71bed986e84e042ae7421227903c5df267b0f4a
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net48.dll|2d3c78e4005a0d324ac13116a71bed986e84e042ae7421227903c5df267b0f4a
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net8.dll|18ef1bbbc980278fa731a369462bc4460ac7e17384f0519ee40d2e62a576f683
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net8.dll|18ef1bbbc980278fa731a369462bc4460ac7e17384f0519ee40d2e62a576f683
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.2/BatchNwc_net8.dll|18ef1bbbc980278fa731a369462bc4460ac7e17384f0519ee40d2e62a576f683
+note=New progress window: shows the stage of each model (opening, setting up, checking, exporting, closing), a bar that moves within each model, elapsed time, time for this model and an estimate of what is left. It stays live while Revit is busy.
