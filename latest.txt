@@ -1,7 +1,7 @@
-version=1.4.3
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net48.dll|bd3412e108826f8d091efbbbc287c25a0ee5670be5ea2bf8202ebe6c0481c70e
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net48.dll|bd3412e108826f8d091efbbbc287c25a0ee5670be5ea2bf8202ebe6c0481c70e
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net8.dll|dba29d8b14052b42bc56b1abae1bf80a655d8f1d5b1d20d54d20010653157902
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net8.dll|dba29d8b14052b42bc56b1abae1bf80a655d8f1d5b1d20d54d20010653157902
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.3/BatchNwc_net8.dll|dba29d8b14052b42bc56b1abae1bf80a655d8f1d5b1d20d54d20010653157902
-note=Required categories now list MEP, Architecture and Structure categories, with MEP / Arch / Structure / All / None buttons. New sets still start with the MEP ones ticked.
+version=1.4.4
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.4/BatchNwc_net48.dll|6d2349b4960da6623e510dc7f69e6671c2b75c81dcb71414390b0ee51dc3cb2a
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.4/BatchNwc_net48.dll|6d2349b4960da6623e510dc7f69e6671c2b75c81dcb71414390b0ee51dc3cb2a
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.4/BatchNwc_net8.dll|60c84409d6b35a642dacdcba0a326921644fe57dc1f9126f4e6a0d8a8ec06df7
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.4/BatchNwc_net8.dll|60c84409d6b35a642dacdcba0a326921644fe57dc1f9126f4e6a0d8a8ec06df7
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.4.4/BatchNwc_net8.dll|60c84409d6b35a642dacdcba0a326921644fe57dc1f9126f4e6a0d8a8ec06df7
+note=Set up views, Set up views first and Fix these models now work on models that are already open in Revit: the view and template are created in your open session and synced (your borrowed elements are kept). Removed the separate "Set up open model" button.
