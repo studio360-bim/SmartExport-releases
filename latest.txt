@@ -1,9 +1,8 @@
-version=1.5.1
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.1/BatchNwc_net48.dll|b895c3399c4919b026c8d14f9226c3d5d769308fb0bbc0cc202abc88519ad921
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.1/BatchNwc_net48.dll|b895c3399c4919b026c8d14f9226c3d5d769308fb0bbc0cc202abc88519ad921
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.1/BatchNwc_net8.dll|6c7dc1bbc818cd9cb13b9b05563ed8d0ae6133a717f57e6f4279644b3dcf5e16
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.1/BatchNwc_net8.dll|6c7dc1bbc818cd9cb13b9b05563ed8d0ae6133a717f57e6f4279644b3dcf5e16
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.1/BatchNwc_net8.dll|6c7dc1bbc818cd9cb13b9b05563ed8d0ae6133a717f57e6f4279644b3dcf5e16
-note=Set up views: the view template now takes control of the settings the standard sets (it could leave categories like Rooms and Spaces unset when an older template excluded them).
-note=A category that has no visibility setting in a 3D view is no longer reported as wrong.
-note=Open folder button only appears after an export; the "already open" note no longer says "exported" during setup.
+version=1.5.2
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net48.dll|a4f169f0008a239c85565fec406cfbfc8091a11181dd9df92fb05490bccf0dcc
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net48.dll|a4f169f0008a239c85565fec406cfbfc8091a11181dd9df92fb05490bccf0dcc
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net8.dll|547468a080501dcbc7d7c87df45be3cabaadea8cbd1e6ac8dd4f908cd0adc01e
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net8.dll|547468a080501dcbc7d7c87df45be3cabaadea8cbd1e6ac8dd4f908cd0adc01e
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.5.2/BatchNwc_net8.dll|547468a080501dcbc7d7c87df45be3cabaadea8cbd1e6ac8dd4f908cd0adc01e
+note=Removed the Update log button (updates are still checked and logged in the background).
+note=All windows float over Revit and do not lock it: the main window, Settings and the report stay open while you work.
