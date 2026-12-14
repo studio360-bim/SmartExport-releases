@@ -1,10 +1,8 @@
-version=1.6.0
-r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net48.dll|eacf913cf69956b1b1d7c4297ba6826e8219e10aa2885e8e148994987b3d4504
-r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net48.dll|eacf913cf69956b1b1d7c4297ba6826e8219e10aa2885e8e148994987b3d4504
-r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net8.dll|a783566805193a2ee9ee60f7a77e8850d4ef7a20ce9189c4a554e55acfbc6bef
-r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net8.dll|a783566805193a2ee9ee60f7a77e8850d4ef7a20ce9189c4a554e55acfbc6bef
-r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.0/BatchNwc_net8.dll|a783566805193a2ee9ee60f7a77e8850d4ef7a20ce9189c4a554e55acfbc6bef
-note=New default Links choice "Auto (by discipline)": ARC, INT and FC models keep only their own RT link (name must contain the discipline and RT); MEP, landscape and every other discipline export without links.
-note=A model that is itself the RT keeps its attached units and pods.
-note=Rules are editable in Settings > Export options (CODE=words).
-note=The report lists the links kept and the links skipped for each model, and warns if no link matched.
+version=1.6.1
+r2023=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net48.dll|2ab16937ff439c4929d234baca05928530b2ed85c47b368b84181fa92f35d19d
+r2024=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net48.dll|2ab16937ff439c4929d234baca05928530b2ed85c47b368b84181fa92f35d19d
+r2025=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net8.dll|359a96fd3a6bba176c694b9c2dae2dc338c45731e03432b04b418e30e3ddb4ec
+r2026=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net8.dll|359a96fd3a6bba176c694b9c2dae2dc338c45731e03432b04b418e30e3ddb4ec
+r2027=https://raw.githubusercontent.com/studio360-bim/SmartExport-releases/main/v1.6.1/BatchNwc_net8.dll|359a96fd3a6bba176c694b9c2dae2dc338c45731e03432b04b418e30e3ddb4ec
+note=Export options now lists the Navisworks settings in two simple columns: element IDs, properties, parameters, room attribute, URLs, divide into levels, room geometry, construction parts, lights, linked CAD, missing materials, coordinates and faceting factor.
+note=Defaults match the Navisworks Revit settings you use. "Use recommended" resets them.
